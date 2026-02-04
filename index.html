@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sudoku </title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <div>
+        <p class="kicker">Sudoku Lab</p>
+        <h1>Sudoku </h1>
+        <p class="subtitle">
+          Fill the grid, bend the rules of gravity, and complete the puzzle.
+        </p>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <span class="label">Timer</span>
+          <span id="timer" class="value">00:00</span>
+        </div>
+        <div class="stat">
+          <span class="label">Status</span>
+          <span id="status" class="value">In progress</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="board-panel">
+      <div id="board" class="board"></div>
+
+      <aside class="controls">
+        <div class="control-card">
+          <h2>Actions</h2>
+          <button id="checkBtn" class="btn primary">Check Solution</button>
+          <button id="resetBtn" class="btn">Reset / New Game</button>
+        </div>
+
+        <div class="control-card info">
+          <h2>How to Play</h2>
+          <ul class="rules">
+            <li>Fill each row, column, and 3×3 block with digits 1–9.</li>
+            <li>Click a cell and type 1–9.</li>
+            <li>Errors highlight instantly.</li>
+          </ul>
+          <div id="message" class="message"></div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <div id="successOverlay" class="overlay">
+    <div class="overlay-card">
+      <h2>Puzzle Solved 🎉</h2>
+      <p>You stabilized the grid. Great work.</p>
+      <button id="newGameBtn" class="btn primary">Play Another</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
